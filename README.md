@@ -30,6 +30,10 @@ I work with data using SQL, Python, Pandas, Excel, and SAS — and I'm currently
 
 ## 📂 Projects
 
+### 🗂️ [Oracle-OT-Sales-Analytics](https://github.com/Njabulo-Kubheka/oracle-ot-sales-analytics)
+An Oracle SQL, PL/SQL and APEX analytics project on a computer hardware seller database, extended with my own analytics views, business logic and a Power BI dashboard.
+> **Stack:** PL/SQL · SQLite · 
+
 ### 🗂️ [HR Leave Management System](https://github.com/Njabulo-Kubheka/HR-leave-management-system)
 A command-line application built in Python that manages employee leave requests and balances using a persistent SQLite database. Demonstrates Python + SQL integration, user authentication, and real business logic.
 > **Stack:** Python · SQLite · sqlite3
