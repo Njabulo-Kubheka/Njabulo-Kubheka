@@ -18,6 +18,7 @@ I work with data using SQL, Python, Pandas, Excel, and SAS — and I'm currently
 ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![PL/SQL](https://img.shields.io/badge/PL/SQL-3776AB?style=flat&logo=pl/sql&logoColor=white).
 
 **Web & Development**
 
